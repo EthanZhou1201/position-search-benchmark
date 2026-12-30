@@ -1,0 +1,20 @@
+test_alternatives_on_one_position_cannot_fill_two_slots (test_candidate.PositionTests.test_alternatives_on_one_position_cannot_fill_two_slots) ... ok
+test_only_complete_suffixes_count_in_a_long_repeated_run (test_candidate.PositionTests.test_only_complete_suffixes_count_in_a_long_repeated_run) ... ok
+test_two_starts_share_the_same_earliest_end (test_candidate.PositionTests.test_two_starts_share_the_same_earliest_end) ... ok
+test_values_and_fields_are_independent_even_at_huge_slop (test_candidate.PositionTests.test_values_and_fields_are_independent_even_at_huge_slop) ... ok
+test_rank_by_hits_then_gap_then_numeric_id_before_limit (test_candidate.RankingTests.test_rank_by_hits_then_gap_then_numeric_id_before_limit) ... ok
+test_repeated_queries_and_calls_preserve_inputs_and_best_gap (test_candidate.RankingTests.test_repeated_queries_and_calls_preserve_inputs_and_best_gap) ... ok
+test_highest_segment_and_last_record_win_even_when_empty (test_candidate.VersionTests.test_highest_segment_and_last_record_win_even_when_empty) ... ok
+test_recreation_cannot_inherit_missing_field_from_pre_delete_version (test_candidate.VersionTests.test_recreation_cannot_inherit_missing_field_from_pre_delete_version) ... ok
+test_adjacent_and_one_gap (test_public.HistoricalSearchTests.test_adjacent_and_one_gap) ... ok
+test_never_join_fields_or_values (test_public.HistoricalSearchTests.test_never_join_fields_or_values) ... ok
+test_single_term_counts_distinct_values_and_positions (test_public.HistoricalSearchTests.test_single_term_counts_distinct_values_and_positions) ... ok
+test_gap_budget_applies_to_the_entire_phrase (test_public.MergeAndPhraseTests.test_gap_budget_applies_to_the_entire_phrase) ... ok
+test_newer_segment_replaces_whole_document_and_deletes (test_public.MergeAndPhraseTests.test_newer_segment_replaces_whole_document_and_deletes) ... ok
+test_repeated_term_requires_distinct_positions (test_public.MergeAndPhraseTests.test_repeated_term_requires_distinct_positions) ... ok
+test_synonym_occurrence_is_a_position_not_a_count_of_terms (test_public.MergeAndPhraseTests.test_synonym_occurrence_is_a_position_not_a_count_of_terms) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.006s
+
+OK
